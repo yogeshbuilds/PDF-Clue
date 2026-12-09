@@ -1,0 +1,49 @@
+{
+  "name": "pdf-clue",
+  "version": "0.1.0",
+  "description": "CLI tool to inspect password-protected PDFs, validate clues, estimate search space, and manage bounded recovery sessions",
+  "type": "module",
+  "main": "dist/cli/index.js",
+  "bin": {
+    "pdf-clue": "dist/cli/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli/index.ts",
+    "start": "node dist/cli/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint src tests",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "pdf",
+    "cli",
+    "password-recovery",
+    "typescript"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "commander": "^13.1.0",
+    "inquirer": "^12.4.0",
+    "pdfjs-dist": "^5.0.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.20.0",
+    "@types/node": "^22.13.0",
+    "@types/pdfkit": "^0.13.8",
+    "eslint": "^9.20.0",
+    "eslint-config-prettier": "^10.0.1",
+    "pdfkit": "^0.16.0",
+    "prettier": "^3.5.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "typescript-eslint": "^8.24.0",
+    "vitest": "^3.0.5"
+  }
+}

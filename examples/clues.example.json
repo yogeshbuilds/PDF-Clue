@@ -1,0 +1,18 @@
+{
+  "minLength": 6,
+  "maxLength": 10,
+  "charsets": {
+    "uppercase": true,
+    "lowercase": true,
+    "numbers": true,
+    "special": false
+  },
+  "prefix": "doc_",
+  "suffix": "26",
+  "fixedPositions": {
+    "4": "A"
+  },
+  "requiredCharacters": ["7"],
+  "excludedCharacters": ["O", "0", "l", "I"],
+  "maxAttempts": 100000
+}
