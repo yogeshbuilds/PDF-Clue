@@ -1,4 +1,3 @@
-
 # PDF Clue
 
 PDF Clue is a local CLI utility concept for helping users
@@ -27,6 +26,15 @@ with comprehensive Vitest tests.
 - ESLint
 - Prettier
 
+## Retry Utility
+
+`src/core/retry.ts` exports `retryWithBackoff`, a generic helper for retrying
+asynchronous operations. `maxAttempts` is the total number of executions.
+Failures are retried by default, with delays starting at `initialDelayMs` and
+doubling on each retry; `backoffFactor` can customize the multiplier. Provide
+`shouldRetry` to stop on selected errors, and inject `sleep` to control delays
+in tests.
+
 ## Development
 
 Install dependencies:
@@ -44,4 +52,5 @@ npm run build
 Run lint:
 
 npm run lint
+
 # PDF-Clue
